@@ -401,10 +401,10 @@ noscript .ns{padding:40px var(--pad);font-family:var(--sans)}
 .hdr-logos img.hl-faculty{height:46px}
 .hdr-logos img.hl-master{height:52px}
 .hdr-logos img.hl-cassin{height:34px}
-.hdr-logos img.hl-cidce{height:44px}
+.hdr-logos img.hl-cidce,.hdr-logos img.hl-region{height:44px}
 .hdr-logos .sep{height:34px}
-@media (max-width:640px){.hdr-logos{gap:9px}.hdr-logos .sep{display:none}.hdr-logos img.hl-faculty{height:30px}.hdr-logos img.hl-master{height:34px}.hdr-logos img.hl-cassin{height:22px}.hdr-logos img.hl-cidce{height:30px}}
-@media (max-width:420px){.hdr-logos{gap:8px}.hdr-logos img.hl-faculty{height:25px}.hdr-logos img.hl-master{height:30px}.hdr-logos img.hl-cassin{height:18px}.hdr-logos img.hl-cidce{height:26px}}
+@media (max-width:640px){.hdr-logos{gap:9px}.hdr-logos .sep{display:none}.hdr-logos img.hl-faculty{height:30px}.hdr-logos img.hl-master{height:34px}.hdr-logos img.hl-cassin{height:22px}.hdr-logos img.hl-cidce,.hdr-logos img.hl-region{height:30px}}
+@media (max-width:420px){.hdr-logos{gap:8px}.hdr-logos img.hl-faculty{height:25px}.hdr-logos img.hl-master{height:30px}.hdr-logos img.hl-cassin{height:18px}.hdr-logos img.hl-cidce,.hdr-logos img.hl-region{height:26px}}
 
 /* ===== speakers: short cards, click for abstract */
 .spk-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:28px}
@@ -550,17 +550,21 @@ dialog.bio{max-height:88vh;overflow:auto}
 .lang>a:hover,.lang>a:focus-visible{background:rgba(201,166,107,.22);color:var(--navy)}
 .lang .ar{font-family:'IBM Plex Sans Arabic','DejaVu Sans',sans-serif;font-size:15px}
 @media (max-width:480px){.lang>a,.lang>span{min-width:38px;padding:6px 10px;font-size:13px}.lang .ar{font-size:14px}}
-@media (max-width:640px){.hdr-logos img.hl-cassin,.hdr-logos img.hl-cidce{display:none}.hdr-logos{min-width:0;flex-shrink:1;overflow:hidden}.hdr-right{flex-shrink:0}}
+@media (max-width:640px){.hdr-logos img.hl-cassin,.hdr-logos img.hl-cidce,.hdr-logos img.hl-region{display:none}.hdr-logos{min-width:0;flex-shrink:1;overflow:hidden}.hdr-right{flex-shrink:0}}
 /* header: Centre Méditerranéen d'Études Juridiques et Judiciaires logo */
 .hdr-logos img.hl-cmejj{height:50px;width:auto}
-@media (max-width:1100px) and (min-width:641px){.hdr-logos{gap:12px}.hdr-logos img.hl-faculty{height:38px}.hdr-logos img.hl-master{height:44px}.hdr-logos img.hl-cassin{height:28px}.hdr-logos img.hl-cidce{height:38px}.hdr-logos img.hl-cmejj{height:42px}.hdr-logos .sep{height:28px}}
+@media (max-width:1100px) and (min-width:641px){.hdr-logos{gap:12px}.hdr-logos img.hl-faculty{height:38px}.hdr-logos img.hl-master{height:44px}.hdr-logos img.hl-cassin{height:28px}.hdr-logos img.hl-cidce,.hdr-logos img.hl-region{height:38px}.hdr-logos img.hl-cmejj{height:42px}.hdr-logos .sep{height:28px}}
 @media (max-width:640px){
   :root{--header-h:124px}
   .hdr-top{flex-wrap:wrap;height:auto;padding:10px 0;row-gap:10px}
   .hdr-logos{flex:1 1 100%;justify-content:center;flex-wrap:wrap;gap:8px 12px;overflow:visible}
-  .hdr-logos img.hl-cassin,.hdr-logos img.hl-cidce{display:inline-block}
-  .hdr-logos img.hl-faculty{height:28px}.hdr-logos img.hl-master{height:32px}.hdr-logos img.hl-cassin{height:20px}.hdr-logos img.hl-cidce{height:28px}.hdr-logos img.hl-cmejj{height:30px}
+  .hdr-logos img.hl-cassin,.hdr-logos img.hl-cidce,.hdr-logos img.hl-region{display:inline-block}
+  .hdr-logos img.hl-faculty{height:28px}.hdr-logos img.hl-master{height:32px}.hdr-logos img.hl-cassin{height:20px}.hdr-logos img.hl-cidce,.hdr-logos img.hl-region{height:28px}.hdr-logos img.hl-cmejj{height:30px}
   .hdr-right{flex:1 1 100%;justify-content:space-between}
   .nav{max-height:calc(100vh - 124px)}
 }
-@media (max-width:360px){.hdr-logos{gap:6px 9px}.hdr-logos img.hl-faculty{height:24px}.hdr-logos img.hl-master{height:28px}.hdr-logos img.hl-cassin{height:17px}.hdr-logos img.hl-cidce{height:24px}.hdr-logos img.hl-cmejj{height:26px}}
+@media (max-width:360px){.hdr-logos{gap:6px 9px}.hdr-logos img.hl-faculty{height:24px}.hdr-logos img.hl-master{height:28px}.hdr-logos img.hl-cassin{height:17px}.hdr-logos img.hl-cidce,.hdr-logos img.hl-region{height:24px}.hdr-logos img.hl-cmejj{height:26px}}
+/* Région Tanger-Tétouan-Al Hoceïma logo (venue) — keeps six logos on one row on phones */
+@media (max-width:640px){.hdr-logos{gap:8px 8px}.hdr-logos img.hl-region{height:24px}}
+@media (max-width:420px){.hdr-logos{gap:6px 6px}.hdr-logos img.hl-faculty{height:24px}.hdr-logos img.hl-master{height:28px}.hdr-logos img.hl-cassin{height:16px}.hdr-logos img.hl-cidce{height:24px}.hdr-logos img.hl-region{height:22px}.hdr-logos img.hl-cmejj{height:26px}}
+@media (max-width:360px){.hdr-logos{gap:5px 5px}.hdr-logos img.hl-faculty{height:21px}.hdr-logos img.hl-master{height:25px}.hdr-logos img.hl-cassin{height:14px}.hdr-logos img.hl-cidce{height:21px}.hdr-logos img.hl-region{height:19px}.hdr-logos img.hl-cmejj{height:23px}}

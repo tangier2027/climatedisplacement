@@ -3648,9 +3648,10 @@
       .media-lbl{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--slate);margin:0 0 6px;padding-bottom:10px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:10px}
       html[lang=ar] .media-lbl{letter-spacing:0;font-size:14.5px}
       .media-lbl svg{width:15px;height:15px;color:var(--gold);flex:none}
-      .mf{display:grid;grid-template-columns:220px 1fr;gap:34px;padding:24px 0 4px;align-items:start}
-      .mf-prev{aspect-ratio:3/4;background:var(--green-tint);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:var(--slate);font-family:var(--sans);font-size:13px;text-align:center;padding:18px;text-decoration:none;overflow:hidden}
-      .mf-prev img.clip{width:100%;height:100%;object-fit:cover;object-position:top}
+      .mf{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:38px;padding:24px 0 4px;align-items:start}
+      .mf-prev{display:block;background:#fff;border:1px solid var(--line);box-shadow:0 10px 30px -18px rgba(16,31,59,.35);overflow:hidden;transition:box-shadow .2s}
+      .mf-prev:hover{box-shadow:0 14px 34px -16px rgba(16,31,59,.45)}
+      .mf-prev img.clip{width:100%;height:auto;display:block}
       .mf-prev svg{width:44px;height:44px;color:var(--gold)}
       .m-logo{height:34px;width:auto;max-width:190px;object-fit:contain;display:block}
       .mf .m-logo{height:46px;max-width:240px;margin-bottom:16px}
@@ -3669,9 +3670,9 @@
       .ml li{display:grid;grid-template-columns:180px 1fr auto;gap:24px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
       .ml .m-head{font-size:19px;margin:2px 0 4px}
       .ml .m-meta{margin:0}
-      .ml .m-btn,.mf-prev{justify-self:start}
+      .ml .m-btn{justify-self:start}
       .m-logo[src$='.svg']{height:48px}
-      @media (max-width:760px){.mf{grid-template-columns:1fr;gap:20px}.mf-prev{width:200px}
+      @media (max-width:760px){.mf{grid-template-columns:1fr;gap:20px}.mf-prev{width:100%}
         .ml li{grid-template-columns:1fr;gap:8px}.ml .m-logo{height:28px}.m-logo-dark{height:22px}}
     </style>
     <div class="wrap">
@@ -3686,13 +3687,13 @@
       <div class="media-grp">
         <p class="media-lbl"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v8a2 2 0 0 1-2 2"/><path d="M7 9h7M7 12h7M7 15h4"/></svg>الصحافة الورقية</p>
         <article class="mf">
-          <div class="mf-prev" role="img" aria-label="قصاصة المقال قريبا"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v8a2 2 0 0 1-2 2"/><path d="M7 9h7M7 12h7M7 15h4"/></svg><span>قصاصة المقال قريبا</span></div>
+          <a class="mf-prev" href="../assets/img/media/ittihad-2026-12-22.jpg" target="_blank" rel="noopener"><img class="clip" src="../assets/img/media/ittihad-2026-12-22.jpg" alt="قصاصة جريدة الاتحاد الاشتراكي، 22 دجنبر 2026، الصفحة 2" loading="lazy"><span class="visually-hidden">(يفتح في نافذة جديدة)</span></a>
           <div>
             <img class="m-logo" src="../assets/img/media/alittihad.png" alt="الاتحاد الاشتراكي" loading="lazy">
             <p class="m-out">الاتحاد الاشتراكي · جريدة يومية</p>
             <h3 class="m-head">طنجة تحتضن مؤتمرا دوليا حول الحماية القانونية للنازحين بسبب التغيرات المناخية</h3>
             <p class="m-meta"><span>22 دجنبر 2026</span><span>العدد 14.475 · الصفحة 2</span><span>بقلم جلال كندالي</span></p>
-            <span class="m-btn off">عرض المقال — قصاصة المقال قريبا</span>
+            <a class="m-btn" href="../assets/img/media/ittihad-2026-12-22.jpg" target="_blank" rel="noopener">عرض المقال <svg viewBox="0 0 12 12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4.5 2H2v8h8V7.5M7 2h3v3M10 2L5.5 6.5"/></svg><span class="visually-hidden">(يفتح في نافذة جديدة)</span></a>
           </div>
         </article>
       </div>

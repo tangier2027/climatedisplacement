@@ -568,3 +568,6 @@ dialog.bio{max-height:88vh;overflow:auto}
 @media (max-width:640px){.hdr-logos{gap:8px 8px}.hdr-logos img.hl-region{height:24px}}
 @media (max-width:420px){.hdr-logos{gap:6px 6px}.hdr-logos img.hl-faculty{height:24px}.hdr-logos img.hl-master{height:28px}.hdr-logos img.hl-cassin{height:16px}.hdr-logos img.hl-cidce{height:24px}.hdr-logos img.hl-region{height:22px}.hdr-logos img.hl-cmejj{height:26px}}
 @media (max-width:360px){.hdr-logos{gap:5px 5px}.hdr-logos img.hl-faculty{height:21px}.hdr-logos img.hl-master{height:25px}.hdr-logos img.hl-cassin{height:14px}.hdr-logos img.hl-cidce{height:21px}.hdr-logos img.hl-region{height:19px}.hdr-logos img.hl-cmejj{height:23px}}
+/* header: seven logos — tighter sizes on mid-width desktops */
+@media (min-width:1101px) and (max-width:1480px){.hdr-logos{gap:10px}.hdr-logos img.hl-faculty{height:38px}.hdr-logos img.hl-master{height:42px}.hdr-logos img.hl-cassin{height:26px}.hdr-logos img.hl-cidce,.hdr-logos img.hl-region{height:36px}.hdr-logos img.hl-cmejj{height:38px}.hdr-logos .sep{height:26px}}
+@media (min-width:1101px) and (max-width:1260px){.hdr-logos{gap:8px}.hdr-logos .sep{display:none}}

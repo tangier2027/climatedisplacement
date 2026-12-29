@@ -1,7 +1,7 @@
 # Tangier 2027 — International Conference Website (static HTML)
 
 Bilingual website of the international conference
-**Refugee Law in the Face of Climate-Induced Migration: What Developments for Effective Contemporary Protection?**
+**The Asylum System between the Objectives of International Protection and the Challenges of Climate-Induced Migration**
 Tangier, 19–21 January 2027 — Faculty of Legal and Political Sciences of Tangier, Abdelmalek Essaâdi University.
 
 It is built like a portfolio site: **plain HTML pages that you edit directly**, one stylesheet, one small script.
